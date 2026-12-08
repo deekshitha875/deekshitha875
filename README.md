@@ -1,13 +1,13 @@
 <div align="center">
 
 <!-- Animated Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=12,16,24,30&height=250&section=header&text=Deekshitha%20Sanivarapu&fontSize=55&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20Builder%20%7C%20CSE%20%E2%80%9827&descAlignY=58&descSize=20&stroke=ffffff&strokeWidth=2" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=12,16,24,30&height=250&section=header&text=Deekshitha%20Sanivarapu&fontSize=55&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20Builder%20%7C%20CSE%20%E2%80%9828&descAlignY=58&descSize=20&stroke=ffffff&strokeWidth=2" />
 
 </div>
 
 <!-- Typing Animation -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&multiline=false&width=600&lines=Hey+there!+I'm+Deekshitha+%F0%9F%91%8B;Full+Stack+Developer+%F0%9F%9A%80;AI+%26+Machine+Learning+Enthusiast+%F0%9F%A4%96;Building+things+that+matter+%F0%9F%92%A1;3rd+Year+CSE+%40+BTech+%F0%9F%8E%93;Open+to+Opportunities+%F0%9F%8C%9F" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&multiline=false&width=600&lines=Hey+there!+I'm+Deekshitha+%F0%9F%91%8B;Full+Stack+Developer+%F0%9F%9A%80;AI+%26+Machine+Learning+Enthusiast+%F0%9F%A4%96;Building+things+that+matter+%F0%9F%92%A1;3rd+Year+CSE+%40+BTech+%28Class+of+%2728%29+%F0%9F%8E%93;Open+to+Opportunities+%F0%9F%8C%9F" alt="Typing SVG" />
 </div>
 
 <br/>
@@ -32,7 +32,7 @@
 class Deekshitha:
     name       = "Deekshitha Sanivarapu"
     role       = "Full Stack Developer"
-    university = "B.Tech CSE — 3rd Year"
+    university = "B.Tech CSE — 3rd Year ('28)"
     location   = "India 🇮🇳"
     
     interests  = [
